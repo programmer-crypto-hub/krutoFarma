@@ -1,0 +1,10 @@
+Left-Right Character Transformation
+Food Instantiation
+Animal Spawn
+Different Animal Spawns
+Score / Health Tracking
+Faster Time-to-time Spawning
+Animal and Food Deletion on Exceeding Boundaries
+UI upon Death, Full Health Loss
+Animal Deletion upon Collision with Food
+Restart And Quit Functions 
